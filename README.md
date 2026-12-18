@@ -2,6 +2,7 @@
 
 Epic / Steam / GOG 限免游戏，每日更新，一键跳转领取。收藏不错过喜加一。
 
-## 本周免费
-- Epic 下一款 Mycore 12月19日开启：https://store.epicgames.com/zh-CN/free-games
-- Steam 火车DLC限免至2027-01-04
+## 当前免费
+- Epic 神秘游戏（假日特卖每日轮换）：当前一轮领取至 2026-12-20 00:00（Asia/Shanghai），下一款神秘游戏约于同一时间解锁。领取入口：https://store.epicgames.com/zh-CN/free-games
+
+> 更新于 2026-12-19。只收录已从官方页面核实的限免信息，游戏名以 Epic 官方页面揭晓为准。
