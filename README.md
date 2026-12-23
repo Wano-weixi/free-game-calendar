@@ -3,12 +3,13 @@
 Epic / Steam / GOG 限免游戏，每日更新，一键跳转领取。收藏不错过喜加一。
 
 ## 当前免费
-- Epic《Dungeon Clawler》：领取至 2026-12-24 00:00（Asia/Shanghai）。领取入口：https://store.epicgames.com/p/dungeon-clawler-e9f16f ｜ 免费游戏页：https://store.epicgames.com/en-US/free-games
+- Epic《Fortune Seller》：领取至 2026-12-25 00:00（Asia/Shanghai）。领取入口：https://store.epicgames.com/p/fortune-seller-218103 ｜ 免费游戏页：https://store.epicgames.com/en-US/free-games
 
 ## 已结束
+- Epic《Dungeon Clawler》：已于 2026-12-24 00:00（Asia/Shanghai）结束。
 - Epic《Demonic Mahjong》：已于 2026-12-23 00:00（Asia/Shanghai）结束。
 - Epic《Graveyard Keeper》：已于 2026-12-22 00:00（Asia/Shanghai）结束。
 - Epic《1000xRESIST》：已于 2026-12-21 00:00（Asia/Shanghai）结束。
 - Epic《PlateUp!》：已于 2026-12-20 00:00（Asia/Shanghai）结束。
 
-> 更新于 2026-12-23。只收录已从官方页面核实的限免信息。
+> 更新于 2026-12-24。只收录已从官方页面核实的限免信息。
