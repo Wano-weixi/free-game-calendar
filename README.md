@@ -3,9 +3,10 @@
 Epic / Steam / GOG 限免游戏，每日更新，一键跳转领取。收藏不错过喜加一。
 
 ## 当前免费
-- Epic《UNBEATABLE》：领取至 2026-12-28 00:00（Asia/Shanghai）。领取入口：https://store.epicgames.com/free-games
+- Epic《Monument Valley 3》（纪念碑谷 3）：领取至 2026-12-29 00:00（Asia/Shanghai）。领取入口：https://store.epicgames.com/p/monument-valley-3-e8f642
 
 ## 已结束
+- Epic《UNBEATABLE》：已于 2026-12-28 00:00（Asia/Shanghai）结束。
 - Epic《DEATHLOOP》：已于 2026-12-27 00:00（Asia/Shanghai）结束。
 - Epic《Sea of Stars: Sunset Edition》：已于 2026-12-26 00:00（Asia/Shanghai）结束。
 - Epic《Fortune Seller》：已于 2026-12-25 00:00（Asia/Shanghai）结束。
@@ -15,4 +16,4 @@ Epic / Steam / GOG 限免游戏，每日更新，一键跳转领取。收藏不�
 - Epic《1000xRESIST》：已于 2026-12-21 00:00（Asia/Shanghai）结束。
 - Epic《PlateUp!》：已于 2026-12-20 00:00（Asia/Shanghai）结束。
 
-> 更新于 2026-12-27。只收录已从官方页面核实的限免信息。
+> 更新于 2026-12-28。只收录已从官方页面核实的限免信息。
